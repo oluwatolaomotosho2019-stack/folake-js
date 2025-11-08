@@ -1,0 +1,1 @@
+console.log("folake", 25, "javascript");
